@@ -3,6 +3,14 @@
 Türkçe ve English açıklamalar aynı sayfada birlikte sunulmuştur.  
 This page includes both Turkish and English descriptions together.
 
+## TR | Güvenlik Notu
+
+Yazılım herhangi bir özel izin istemez, taşınabilir olarak da kullanılabilir ve basit bir kod yapısına sahiptir. Sistem dosyaları veya bilgisayarınızdaki kişisel dosyalar ile çalışmaz. Temel amacı yalnızca deprem verilerini görüntülemektir.
+
+## EN | Security Note
+
+The software does not request any special permissions, can also be used as a portable application, and has a simple code structure. It does not interact with system files or personal files on your computer. Its main purpose is only to display earthquake data.
+
 ---
 
 ## TR | Sismo Radar Nedir?
@@ -244,3 +252,10 @@ In critical situations, users should not rely on a single piece of software alon
 
 - [Main Repository](https://github.com/edizdar/sismo-radar)
 - [Releases](https://github.com/edizdar/sismo-radar/releases)
+
+## Daha Fazla Bilgi | Learn More
+
+**TR:** Ayrıntılı kullanım bilgileri ve rehberler için Wiki sayfasını ziyaret edin.  
+**EN:** Visit the Wiki page for detailed guides and usage information.
+
+[GitHub Wiki](../../wiki)
